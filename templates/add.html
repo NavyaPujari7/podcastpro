@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Podcast</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            width: 300px;
+        }
+        input, button {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        a {
+            text-decoration: none;
+            color: #2563eb;
+        }
+    </style>
+</head>
+<body>
+
+<h2>➕ Add Podcast</h2>
+
+<form method="POST">
+    <input name="title" placeholder="Podcast Title" required>
+    <input name="host" placeholder="Host Name" required>
+    <input name="episodes" type="number" placeholder="Episodes" required>
+
+    <!-- Audio file path -->
+    <input name="audio" placeholder="audio/filename.mp3" required>
+
+    <button type="submit">Save Podcast</button>
+</form>
+
+<br>
+<a href="/">⬅ Back to Library</a>
+
+</body>
+</html>

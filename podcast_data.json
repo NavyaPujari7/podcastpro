@@ -1,0 +1,20 @@
+[
+    {
+        "Title": "Tech Podcast",
+        "Host": "Nandini",
+        "Episodes": 1,
+        "Audio": "audio/tech.mp3"
+    },
+    {
+        "Title": "History Podcast",
+        "Host": "Eesha Sanjana",
+        "Episodes": 1,
+        "Audio": "audio/history.mp3"
+    },
+    {
+        "Title": "Mindfulness Podcast",
+        "Host": "Thilokasha",
+        "Episodes": 1,
+        "Audio": "audio/mindful.mp3"
+    }
+]
